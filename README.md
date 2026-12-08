@@ -1,16 +1,17 @@
-## Hi there 👋
+### About Me
 
-<!--
-**Zjeu/Zjeu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer. Building things, experimenting with different tools, and figuring stuff out along the way.
 
-Here are some ideas to get you started:
+* Working on personal projects and side experiments
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Mostly interested in backend, scripting, and web development
+
+* Feel free to reach out or check out my repositories
+
+### Languages & Tools
+
+### GitHub Metrics
+
+### Activity Graph
+
+### Connect
