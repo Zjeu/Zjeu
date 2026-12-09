@@ -1,6 +1,6 @@
 # Zjeu
 
-I'm from Iran. I mostly write Minecraft server plugins in Java, mainly for Velocity and Spigot/Paper. Lately I've also been messing around with an Electron app (Plexo).
+I'm from Iran. I mostly write Minecraft server plugins in Java, mainly for Velocity and Spigot/Paper.
 
 ## Stack
 
